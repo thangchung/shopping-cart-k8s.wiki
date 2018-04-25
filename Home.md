@@ -1,0 +1,1 @@
+https://github.com/adamsitnik/awesome-dot-net-performance

@@ -1,1 +1,7 @@
-https://github.com/adamsitnik/awesome-dot-net-performance
+- https://github.com/adamsitnik/awesome-dot-net-performance
+- https://github.com/veggiemonk/awesome-docker
+
+- https://github.com/IBM/microservices-traffic-management-using-istio <== Good one
+- https://github.com/francescou/docker-continuous-deployment
+- https://www.packtpub.com/mapt/book/virtualization_and_cloud/9781786468390/9/09lvl1sec63/swagger-docs
+- https://news.ycombinator.com/item?id=14410533 <== Istio introduction and discussion

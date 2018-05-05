@@ -8,5 +8,6 @@
 - https://engineering.bitnami.com/articles/serverless-service-mesh-with-kubeless-and-istio.html <== serverless
 
 # Service Mesh theory
+- [Kubernetes - CI/CD](https://www.solinea.com/blog/solinea-kubernetes-io)
 - [MSA to Service Mesh](https://avinetworks.com/what-are-microservices-and-containers/)
 - [Building MSA with Istio](https://weeraman.com/building-a-service-mesh-with-istio-be5ccce1bf98)

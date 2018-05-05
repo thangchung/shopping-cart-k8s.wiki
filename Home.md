@@ -10,4 +10,5 @@
 # Service Mesh theory
 - [Kubernetes - CI/CD](https://www.solinea.com/blog/solinea-kubernetes-io)
 - [MSA to Service Mesh](https://avinetworks.com/what-are-microservices-and-containers/)
+![](https://avinetworks.com/wp-content/uploads/2017/03/application-services-for-containers-and-microservices-2.svg)
 - [Building MSA with Istio](https://weeraman.com/building-a-service-mesh-with-istio-be5ccce1bf98)

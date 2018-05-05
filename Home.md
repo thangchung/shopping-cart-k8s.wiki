@@ -9,3 +9,4 @@
 
 # Service Mesh theory
 - [MSA to Service Mesh](https://avinetworks.com/what-are-microservices-and-containers/)
+- [Building MSA with Istio](https://weeraman.com/building-a-service-mesh-with-istio-be5ccce1bf98)

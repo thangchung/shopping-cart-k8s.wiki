@@ -21,6 +21,7 @@
 
 # Service Mesh theory
 - [Kubernetes - CI/CD](https://www.solinea.com/blog/solinea-kubernetes-io)
+- [Connecting All Abstractions with Istio](https://www.slideshare.net/Pivotal/connecting-all-abstractions-with-istio) - Excellent slides
 - [Service Mesh and API Gateway interplay](https://gist.github.com/StevenACoffman/acf1133da6c5ff5226c0f6eb8fbd8132)
 - Kubernetes concepts
 ![](https://pbs.twimg.com/media/DBzjTTKUIAA1OvE.jpg)

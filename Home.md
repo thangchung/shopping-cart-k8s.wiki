@@ -20,6 +20,7 @@
 - https://github.com/IBM/microservices-traffic-management-using-istio <== Good one
 - https://github.com/francescou/docker-continuous-deployment
 - https://github.com/microservice-patterns/ftgo-application
+- [microbank](https://github.com/patrocinio/microbank) - with Helm Chart
 
 # Service Mesh theory
 - [Kubernetes - CI/CD](https://www.solinea.com/blog/solinea-kubernetes-io)

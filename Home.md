@@ -14,10 +14,12 @@
 - [istio source-code](https://github.com/istio/istio/tree/master/samples)
 - [istio-tutorial](https://github.com/redhat-developer-demos/istio-tutorial) - Istio tutorials by Linux Foundation, focus on jeager tracing.
 - [oreilly-docker-java-shopping](https://github.com/danielbryantuk/oreilly-docker-java-shopping) - Kubernetes with Ambassador
+- [coolstore-microservice](https://github.com/jbossdemocentral/coolstore-microservice) -  Port it to .NET Core
 - [guestbook](https://github.com/IBM/guestbook) - Guestbook by IBM
 - [istio101](https://github.com/IBM/istio101) - istio101 and [kube101](https://github.com/IBM/kube101) by IBM
 - https://github.com/IBM/microservices-traffic-management-using-istio <== Good one
 - https://github.com/francescou/docker-continuous-deployment
+- https://github.com/microservice-patterns/ftgo-application
 
 # Service Mesh theory
 - [Kubernetes - CI/CD](https://www.solinea.com/blog/solinea-kubernetes-io)

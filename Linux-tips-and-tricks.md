@@ -13,3 +13,5 @@ A simple command (one which doesn't need to remain running) could use an `Upstar
 ```
 
 Save this in a `.conf` file in `/etc/init` (if you need it to run as root when the system boots up), or in  `~/.config/upstart` (if you need it to run as your user when you log in).
+
+Reference to https://askubuntu.com/questions/814/how-to-run-scripts-on-start-up

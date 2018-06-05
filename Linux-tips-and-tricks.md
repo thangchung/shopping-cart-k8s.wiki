@@ -33,3 +33,17 @@ For example with Windows,
 ```
 
 References at https://www.techrepublic.com/article/how-to-easily-add-an-ssh-fingerprint-to-your-knownhosts-file-in-linux/
+
+### Make docker pull/push with maximum threads
+
+```
+> sudo touch /etc/docker/daemon.json
+> sudo nano /etc/docker/daemon.json
+{
+  "debug": true,
+  "max-concurrent-downloads": 3,
+  "max-concurrent-uploads": 5
+}
+```
+
+Reference at https://github.com/moby/moby/blob/v1.12.3/docs/reference/commandline/dockerd.md#linux-configuration-file and https://docs.docker.com/config/daemon/#configure-the-docker-daemon

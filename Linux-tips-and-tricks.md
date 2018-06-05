@@ -15,3 +15,21 @@ A simple command (one which doesn't need to remain running) could use an `Upstar
 Save this in a `.conf` file in `/etc/init` (if you need it to run as root when the system boots up), or in  `~/.config/upstart` (if you need it to run as your user when you log in).
 
 Reference to https://askubuntu.com/questions/814/how-to-run-scripts-on-start-up
+
+### How to easily add an SSH fingerprint to your known_hosts file in Linux
+
+```
+> ssh-keygen -R [hostname]
+> ssh-keygen -R [ip_address]
+> ssh-keygen -R [hostname],[ip_address]
+> ssh-keyscan -H [hostname],[ip_address] >> ~/.ssh/known_hosts
+> ssh-keyscan -H [ip_address] >> ~/.ssh/known_hosts
+> ssh-keyscan -H [hostname] >> ~/.ssh/known_hosts
+```
+For example with Windows,
+
+```
+> ssh-keyscan -H [ip_address] >> [path to your username]\.ssh\known_hosts
+```
+
+References at https://www.techrepublic.com/article/how-to-easily-add-an-ssh-fingerprint-to-your-knownhosts-file-in-linux/

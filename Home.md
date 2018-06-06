@@ -9,7 +9,7 @@
 - https://www.packtpub.com/mapt/book/virtualization_and_cloud/9781786468390/9/09lvl1sec63/swagger-docs
 - https://news.ycombinator.com/item?id=14410533 <== Istio introduction and discussion
 - https://engineering.bitnami.com/articles/serverless-service-mesh-with-kubeless-and-istio.html <== serverless
-- [Secure your Kubernetes services with NGINX ingress controller, tls and more](https://carlos.mendible.com/2018/03/20/secure-your-kubernetes-services-with-nginx-ingress-controller-tls-and-more/) - nginx-ingress with full guidance.
+- [Secure your Kubernetes services with NGINX ingress controller, tls and more](https://carlos.mendible.com/2018/03/20/secure-your-kubernetes-services-with-nginx-ingress-controller-tls-and-more/) - nginx-ingress with full guidance, and [multiple routes](https://github.com/kubernetes/ingress-nginx/issues/2349).
 
 # Source Code
 - [istio source-code](https://github.com/istio/istio/tree/master/samples)

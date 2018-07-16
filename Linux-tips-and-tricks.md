@@ -47,3 +47,13 @@ References at https://www.techrepublic.com/article/how-to-easily-add-an-ssh-fing
 ```
 
 Reference at https://github.com/moby/moby/blob/v1.12.3/docs/reference/commandline/dockerd.md#linux-configuration-file and https://docs.docker.com/config/daemon/#configure-the-docker-daemon
+
+### Got `exec user process caused "no such file or directory"`
+
+Normally, it happens in Windows OS, but run Linux `bash shell`
+
+```
+> git config --global core.eol lf
+> git config --global core.autocrlf input
+> find . -type f -print0 | xargs -0 dos2unix
+```
